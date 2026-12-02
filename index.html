@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lia - Front-end Developer Portfolio">
+  <title>Lia — Front-end Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pretendard:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 배경 영상: assets 폴더의 water-bg-10s.mp4를 사용합니다. -->
+  <div class="background" aria-hidden="true">
+    <video class="background__video" autoplay muted loop playsinline preload="metadata">
+      <source src="assets/water-bg-10s.mp4" type="video/mp4">
+    </video>
+    <div class="background__veil"></div>
+    <div class="background__grain"></div>
+  </div>
+
+  <div class="site-shell">
+    <aside class="profile-card">
+      <a class="brand" href="#home" aria-label="처음으로">
+        <span class="brand__mark">L</span>
+        <span class="brand__name">Lia<span class="accent">.</span></span>
+      </a>
+
+      <div class="profile-card__photo-wrap">
+        <img class="profile-card__photo"
+             src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&auto=format&fit=crop&q=85"
+             alt="프로필 사진">
+        <span class="availability"><i></i> AVAILABLE FOR WORK</span>
+      </div>
+
+      <div class="profile-card__intro">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Lia Kim</h1>
+        <p class="profile-card__role">Front-end Developer</p>
+        <p class="profile-card__copy">작은 디테일까지 고민하며<br>좋은 사용자 경험을 만드는 개발자입니다.</p>
+      </div>
+
+      <div class="profile-card__socials" aria-label="소셜 링크">
+        <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">IG</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+      </div>
+      <a class="contact-button" href="mailto:hello@example.com">
+        <span>Let's talk</span><span aria-hidden="true">↗</span>
+      </a>
+      <p class="profile-card__footer">© <span id="year"></span> LIA KIM</p>
+    </aside>
+
+    <main class="main-content">
+      <section class="section hero is-visible" id="home" data-section>
+        <div class="hero__topline"><span class="eyebrow">PORTFOLIO / 2026</span><span class="availability availability--top"><i></i> OPEN TO OPPORTUNITIES</span></div>
+        <div class="hero__content">
+          <p class="hero__hello reveal">안녕하세요, 반가워요 <span class="wave">✳</span></p>
+          <h2 class="hero__title reveal">I build<br><span>digital</span> experiences<span class="accent">.</span></h2>
+          <p class="hero__description reveal">사용자의 시선에서 생각하고, 감각적인 디자인과 탄탄한 코드로<br class="desktop-only"> 오래 기억에 남는 웹 경험을 만듭니다.</p>
+          <a class="text-link reveal" href="#projects">프로젝트 둘러보기 <span>↓</span></a>
+        </div>
+        <div class="hero__bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 04</span></div>
+      </section>
+
+      <section class="section content-section" id="about" data-section>
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 / ABOUT ME</p>
+          <h2>Curiosity makes<br><span>better things.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead">배우는 것을 즐기고, 더 나은 방법을 찾아가는 프론트엔드 개발자입니다.</p>
+            <p>웹 표준과 접근성을 바탕으로 사용하기 편한 화면을 구현합니다. 디자인 의도를 정확하게 이해하고, 작은 인터랙션 하나에도 이유를 담으려고 노력합니다.</p>
+            <p>새로운 기술을 익히는 데 주저하지 않으며 기획부터 구현, 배포까지 함께 고민하는 개발자가 되고 싶습니다.</p>
+          </div>
+          <div class="stats-grid reveal">
+            <div class="stat-card"><strong>03<span>+</span></strong><small>YEARS OF<br>LEARNING</small></div>
+            <div class="stat-card"><strong>12<span>+</span></strong><small>PROJECTS<br>COMPLETED</small></div>
+            <div class="stat-card"><strong>∞</strong><small>CURIOSITY<br>TO LEARN</small></div>
+            <div class="stat-card stat-card--note"><span>“</span><p>Good design is<br>in the details.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section content-section" id="skills" data-section>
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 / WHAT I DO</p>
+          <h2>My <span>skills.</span></h2>
+          <p class="section-subtitle">기본에 충실하고, 필요한 기술을 유연하게 활용합니다.</p>
+        </div>
+        <div class="skills-layout">
+          <div class="skill-list reveal">
+            <div class="skill-item"><div class="skill-item__top"><span>HTML5 / CSS3</span><b>95%</b></div><div class="skill-track"><i data-level="95"></i></div></div>
+            <div class="skill-item"><div class="skill-item__top"><span>JavaScript</span><b>85%</b></div><div class="skill-track"><i data-level="85"></i></div></div>
+            <div class="skill-item"><div class="skill-item__top"><span>jQuery</span><b>88%</b></div><div class="skill-track"><i data-level="88"></i></div></div>
+            <div class="skill-item"><div class="skill-item__top"><span>React</span><b>75%</b></div><div class="skill-track"><i data-level="75"></i></div></div>
+            <div class="skill-item"><div class="skill-item__top"><span>Figma / Photoshop</span><b>78%</b></div><div class="skill-track"><i data-level="78"></i></div></div>
+          </div>
+          <div class="tool-grid reveal">
+            <div class="tool-card"><span class="tool-icon tool-icon--orange">5</span><b>HTML5</b><small>Markup</small></div>
+            <div class="tool-card"><span class="tool-icon tool-icon--blue">✳</span><b>CSS3</b><small>Styling</small></div>
+            <div class="tool-card"><span class="tool-icon tool-icon--yellow">JS</span><b>JavaScript</b><small>Interaction</small></div>
+            <div class="tool-card"><span class="tool-icon tool-icon--cyan">⚛</span><b>React</b><small>Library</small></div>
+            <div class="tool-card"><span class="tool-icon tool-icon--purple">F</span><b>Figma</b><small>Design</small></div>
+            <div class="tool-card"><span class="tool-icon tool-icon--green">G</span><b>Git</b><small>Version control</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section content-section" id="projects" data-section>
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 / SELECTED WORK</p>
+          <h2>Featured <span>projects.</span></h2>
+          <p class="section-subtitle">고민과 시도가 담긴 작업들을 소개합니다.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-card--large reveal">
+            <a class="project-card__image" href="https://www.behance.net/" target="_blank" rel="noreferrer">
+              <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=1200&auto=format&fit=crop&q=85" alt="브랜드 웹사이트 디자인 프로젝트">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>WEB DESIGN · RESPONSIVE</span><span>2026</span></div>
+            <h3>Brand Experience Website</h3>
+            <p>브랜드의 아이덴티티를 담은 반응형 웹사이트 구축</p>
+            <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://www.behance.net/" target="_blank" rel="noreferrer">
+              <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=1000&auto=format&fit=crop&q=85" alt="모바일 쇼핑몰 프로젝트">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>E-COMMERCE</span><span>2025</span></div>
+            <h3>Minimal Shop</h3>
+            <p>직관적인 탐색에 집중한 온라인 스토어</p>
+            <div class="tag-list"><span>HTML</span><span>jQuery</span><span>Swiper</span></div>
+          </article>
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://www.behance.net/" target="_blank" rel="noreferrer">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&auto=format&fit=crop&q=85" alt="대시보드 프로젝트">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>DASHBOARD · UI</span><span>2025</span></div>
+            <h3>Data Dashboard</h3>
+            <p>정보를 빠르게 파악할 수 있는 대시보드 UI</p>
+            <div class="tag-list"><span>React</span><span>Chart</span><span>CSS</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section content-section" id="experience" data-section>
+        <div class="section-heading reveal">
+          <p class="eyebrow">04 / MY JOURNEY</p>
+          <h2>Education & <span>experience.</span></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><span class="timeline-item__date">2024 — NOW</span><div><h3>Front-end Developer</h3><p class="timeline-item__place">Creative Studio · Seoul</p><p>브랜드 웹사이트 및 쇼핑몰 구축, 반응형 UI 개발과 유지보수</p></div><span class="timeline-dot"></span></article>
+          <article class="timeline-item reveal"><span class="timeline-item__date">2023 — 2024</span><div><h3>Web Design & Development</h3><p class="timeline-item__place">Digital Academy</p><p>웹 디자인, 퍼블리싱 및 프론트엔드 개발 과정 수료</p></div><span class="timeline-dot"></span></article>
+          <article class="timeline-item reveal"><span class="timeline-item__date">2020 — 2023</span><div><h3>Visual Communication</h3><p class="timeline-item__place">University</p><p>시각 디자인 기초와 디지털 콘텐츠 제작 경험</p></div><span class="timeline-dot"></span></article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" data-section>
+        <div class="contact-section__inner reveal">
+          <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+          <h2>Let's make<br><span>something great.</span></h2>
+          <p>새로운 프로젝트와 좋은 인연을 기다리고 있어요.<br>편하게 연락 주세요.</p>
+          <a class="contact-button contact-button--wide" href="mailto:hello@example.com"><span>hello@example.com</span><span>↗</span></a>
+        </div>
+        <div class="contact-bottom"><span>THANKS FOR SCROLLING</span><span>DESIGNED & BUILT WITH CARE · 2026</span></div>
+      </section>
+    </main>
+
+    <nav class="side-nav" aria-label="페이지 메뉴">
+      <a href="#home" class="side-nav__link is-active" aria-label="Home" title="Home"><span class="nav-dot"></span><span class="side-nav__label">HOME</span></a>
+      <a href="#about" class="side-nav__link" aria-label="About" title="About"><span class="nav-dot"></span><span class="side-nav__label">ABOUT</span></a>
+      <a href="#skills" class="side-nav__link" aria-label="Skills" title="Skills"><span class="nav-dot"></span><span class="side-nav__label">SKILLS</span></a>
+      <a href="#projects" class="side-nav__link" aria-label="Projects" title="Projects"><span class="nav-dot"></span><span class="side-nav__label">WORK</span></a>
+      <a href="#experience" class="side-nav__link" aria-label="Experience" title="Experience"><span class="nav-dot"></span><span class="side-nav__label">JOURNEY</span></a>
+      <a href="#contact" class="side-nav__link" aria-label="Contact" title="Contact"><span class="nav-dot"></span><span class="side-nav__label">CONTACT</span></a>
+    </nav>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
