@@ -3,12 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Lia - Front-end Developer Portfolio">
-  <title>Lia — Front-end Developer</title>
+  <meta name="description" content="jinsu - Developer Portfolio">
+  <title>Park Jinsu — Web Publisher</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pretendard:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+<style>
+
+/* ===== Project preview enlargement ===== */
+#projects .project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 34px;
+  align-items: start;
+}
+
+#projects .project-card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  min-height: 300px;
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+#projects .project-card__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform .55s ease;
+}
+
+#projects .project-card:hover .project-card__image img {
+  transform: scale(1.045);
+}
+
+/* The first featured project gets an even larger portrait-style preview. */
+#projects .project-card--large .project-card__image {
+  aspect-ratio: 5 / 4;
+  min-height: 390px;
+}
+
+@media (max-width: 900px) {
+  #projects .project-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  #projects .project-card__image {
+    aspect-ratio: 4 / 3;
+    min-height: 260px;
+  }
+
+  #projects .project-card--large .project-card__image {
+    aspect-ratio: 4 / 3;
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 520px) {
+  #projects .project-card__image,
+  #projects .project-card--large .project-card__image {
+    aspect-ratio: 3 / 4;
+    min-height: 0;
+  }
+}
+</style>
 </head>
 <body>
   <!-- 배경 영상: assets 폴더의 water-bg-10s.mp4를 사용합니다. -->
@@ -23,42 +85,41 @@
   <div class="site-shell">
     <aside class="profile-card">
       <a class="brand" href="#home" aria-label="처음으로">
-        <span class="brand__mark">L</span>
-        <span class="brand__name">Lia<span class="accent">.</span></span>
+        <span class="brand__mark">P</span>
+        <span class="brand__name">Jinsu<span class="accent">.</span></span>
       </a>
 
       <div class="profile-card__photo-wrap">
         <img class="profile-card__photo"
-             src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&auto=format&fit=crop&q=85"
+             src="/img/profile.jpg"
              alt="프로필 사진">
         <span class="availability"><i></i> AVAILABLE FOR WORK</span>
       </div>
 
       <div class="profile-card__intro">
         <p class="eyebrow">HELLO, I'M</p>
-        <h1>Lia Kim</h1>
-        <p class="profile-card__role">Front-end Developer</p>
-        <p class="profile-card__copy">작은 디테일까지 고민하며<br>좋은 사용자 경험을 만드는 개발자입니다.</p>
+        <h1>Park Jinsu</h1>
+        <p class="profile-card__role">Web Publisher</p>
+        <p class="profile-card__copy">작은 디테일까지 고민하며<br>만드는 퍼블리셔입니다.</p>
       </div>
 
       <div class="profile-card__socials" aria-label="소셜 링크">
-        <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
-        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">IG</a>
-        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+        <a href="https://github.com/jinsu1" target="_blank" rel="noreferrer" aria-label="GitHub">GIT</a>
+        <a href="https://jinsu1.github.io/blog/" target="_blank" rel="noreferrer" aria-label="Blug">BLOG</a>
       </div>
-      <a class="contact-button" href="mailto:hello@example.com">
+      <a class="contact-button" target="_blank" href="https://mail.google.com/mail/?view=cm&fs=1&to=jinsu4205@gmail.com">
         <span>Let's talk</span><span aria-hidden="true">↗</span>
       </a>
-      <p class="profile-card__footer">© <span id="year"></span> LIA KIM</p>
+      <p class="profile-card__footer">© <span id="year"></span> Park Jinsu</p>
     </aside>
 
     <main class="main-content">
       <section class="section hero is-visible" id="home" data-section>
         <div class="hero__topline"><span class="eyebrow">PORTFOLIO / 2026</span><span class="availability availability--top"><i></i> OPEN TO OPPORTUNITIES</span></div>
         <div class="hero__content">
-          <p class="hero__hello reveal">안녕하세요, 반가워요 <span class="wave">✳</span></p>
-          <h2 class="hero__title reveal">I build<br><span>digital</span> experiences<span class="accent">.</span></h2>
-          <p class="hero__description reveal">사용자의 시선에서 생각하고, 감각적인 디자인과 탄탄한 코드로<br class="desktop-only"> 오래 기억에 남는 웹 경험을 만듭니다.</p>
+          <p class="hero__hello reveal">반가워요<span class="wave">✳</span></p>
+          <h2 class="hero__title reveal">I Build<br><span>Digital</span> Experiences<span class="accent">.</span></h2>
+          <p class="hero__description reveal">사용자의 시선에서 생각하며 탄탄한 코드로<br class="desktop-only"> 오래 기억에 남는 웹사이트를 만듭니다.</p>
           <a class="text-link reveal" href="#projects">프로젝트 둘러보기 <span>↓</span></a>
         </div>
         <div class="hero__bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 04</span></div>
@@ -71,15 +132,15 @@
         </div>
         <div class="about-grid">
           <div class="about-copy reveal">
-            <p class="lead">배우는 것을 즐기고, 더 나은 방법을 찾아가는 프론트엔드 개발자입니다.</p>
+            <p class="lead">배우는 것을 즐기고, 더 나은 방법을 찾아가는 퍼블리셔입니다.</p>
             <p>웹 표준과 접근성을 바탕으로 사용하기 편한 화면을 구현합니다. 디자인 의도를 정확하게 이해하고, 작은 인터랙션 하나에도 이유를 담으려고 노력합니다.</p>
-            <p>새로운 기술을 익히는 데 주저하지 않으며 기획부터 구현, 배포까지 함께 고민하는 개발자가 되고 싶습니다.</p>
+            <p>새로운 기술을 익히는 데 주저하지 않으며, 끊임없는 배움과 도전으로 한 단계 더 성장합니다.</p>
           </div>
           <div class="stats-grid reveal">
-            <div class="stat-card"><strong>03<span>+</span></strong><small>YEARS OF<br>LEARNING</small></div>
-            <div class="stat-card"><strong>12<span>+</span></strong><small>PROJECTS<br>COMPLETED</small></div>
+            <div class="stat-card"><strong>06<span>+</span></strong><small>YEARS OF<br>LEARNING</small></div>
+            <div class="stat-card"><strong>20<span>+</span></strong><small>PROJECTS<br>COMPLETED</small></div>
             <div class="stat-card"><strong>∞</strong><small>CURIOSITY<br>TO LEARN</small></div>
-            <div class="stat-card stat-card--note"><span>“</span><p>Good design is<br>in the details.</p></div>
+            <div class="stat-card stat-card--note"><p><span>“</span>Good development is<br>in the details.<span>“</span></p></div>
           </div>
         </div>
       </section>
@@ -92,20 +153,30 @@
         </div>
         <div class="skills-layout">
           <div class="skill-list reveal">
-            <div class="skill-item"><div class="skill-item__top"><span>HTML5 / CSS3</span><b>95%</b></div><div class="skill-track"><i data-level="95"></i></div></div>
+            <div class="skill-item"><div class="skill-item__top"><span>HTML5</span><b>95%</b></div><div class="skill-track"><i data-level="95"></i></div></div>
+            <div class="skill-item"><div class="skill-item__top"><span>CSS3</span><b>95%</b></div><div class="skill-track"><i data-level="95"></i></div></div>
             <div class="skill-item"><div class="skill-item__top"><span>JavaScript</span><b>85%</b></div><div class="skill-track"><i data-level="85"></i></div></div>
             <div class="skill-item"><div class="skill-item__top"><span>jQuery</span><b>88%</b></div><div class="skill-track"><i data-level="88"></i></div></div>
+            <div class="skill-item"><div class="skill-item__top"><span>Cafe24</span><b>90%</b></div><div class="skill-track"><i data-level="90"></i></div></div>
+            <div class="skill-item"><div class="skill-item__top"><span>Imweb</span><b>80%</b></div><div class="skill-track"><i data-level="80"></i></div></div>
+            <div class="skill-item"><div class="skill-item__top"><span>WordPress</span><b>65%</b></div><div class="skill-track"><i data-level="65"></i></div></div>
+
+            <!--
             <div class="skill-item"><div class="skill-item__top"><span>React</span><b>75%</b></div><div class="skill-track"><i data-level="75"></i></div></div>
             <div class="skill-item"><div class="skill-item__top"><span>Figma / Photoshop</span><b>78%</b></div><div class="skill-track"><i data-level="78"></i></div></div>
+            -->
           </div>
           <div class="tool-grid reveal">
             <div class="tool-card"><span class="tool-icon tool-icon--orange">5</span><b>HTML5</b><small>Markup</small></div>
             <div class="tool-card"><span class="tool-icon tool-icon--blue">✳</span><b>CSS3</b><small>Styling</small></div>
             <div class="tool-card"><span class="tool-icon tool-icon--yellow">JS</span><b>JavaScript</b><small>Interaction</small></div>
-            <div class="tool-card"><span class="tool-icon tool-icon--cyan">⚛</span><b>React</b><small>Library</small></div>
             <div class="tool-card"><span class="tool-icon tool-icon--purple">F</span><b>Figma</b><small>Design</small></div>
-            <div class="tool-card"><span class="tool-icon tool-icon--green">G</span><b>Git</b><small>Version control</small></div>
-          </div>
+            <div class="tool-card"><span class="tool-icon tool-icon--dark">G</span><b>Git</b><small>Version Control</small></div>
+            <div class="tool-card"><span class="tool-icon tool-icon--green">J</span><b>jQuery</b><small>JavaScript Library</small></div>
+            <div class="tool-card"><span class="tool-icon tool-icon--purple">C</span><b>Cafe24</b><small>E-commerce Platform</small></div>
+            <div class="tool-card"><span class="tool-icon tool-icon--purple">I</span><b>Imweb</b><small>Website Builder</small></div>
+            <div class="tool-card"><span class="tool-icon tool-icon--purple">W</span><b>WordPress</b><small>CMS Platform</small></div>
+                      </div>
         </div>
       </section>
 
@@ -116,35 +187,160 @@
           <p class="section-subtitle">고민과 시도가 담긴 작업들을 소개합니다.</p>
         </div>
         <div class="project-grid">
-          <article class="project-card project-card--large reveal">
-            <a class="project-card__image" href="https://www.behance.net/" target="_blank" rel="noreferrer">
-              <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=1200&auto=format&fit=crop&q=85" alt="브랜드 웹사이트 디자인 프로젝트">
+          <article class="project-card project-card reveal">
+            <a class="project-card__image" href="https://bnp5300.cafe24.com/skin-skin4" target="_blank" rel="noopener noreferrer" aria-label="브리타 사이트 새 창으로 열기">
+              <img src="/img/브리타.png" alt="브리타 프로젝트 미리보기">
               <span class="project-card__arrow">↗</span>
             </a>
-            <div class="project-card__meta"><span>WEB DESIGN · RESPONSIVE</span><span>2026</span></div>
-            <h3>Brand Experience Website</h3>
-            <p>브랜드의 아이덴티티를 담은 반응형 웹사이트 구축</p>
-            <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="project-card__meta"><span>CAFE24</span><span>PROJECT</span></div>
+            <h3>브리타</h3>
+            <p>카페24 쇼핑몰 커스터마이징</p>
+            <div class="tag-list"><span>커스터마이징</span><span>정수기</span><span>쇼핑몰</span></div>
           </article>
+
           <article class="project-card reveal">
-            <a class="project-card__image" href="https://www.behance.net/" target="_blank" rel="noreferrer">
-              <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=1000&auto=format&fit=crop&q=85" alt="모바일 쇼핑몰 프로젝트">
+            <a class="project-card__image" href="https://ecudemo387386.cafe24.com/skin-skin14" target="_blank" rel="noopener noreferrer" aria-label="A타입 라운딩 사이트 새 창으로 열기">
+              <img src="/img/A_rounding.png" alt="A타입 라운딩 프로젝트 미리보기">
               <span class="project-card__arrow">↗</span>
             </a>
-            <div class="project-card__meta"><span>E-COMMERCE</span><span>2025</span></div>
-            <h3>Minimal Shop</h3>
-            <p>직관적인 탐색에 집중한 온라인 스토어</p>
-            <div class="tag-list"><span>HTML</span><span>jQuery</span><span>Swiper</span></div>
+            <div class="project-card__meta"><span>CAFE24</span><span>PROJECT</span></div>
+            <h3>LUX · ROUNDING</h3>
+            <p>카페24 쇼핑몰 스킨</p>
+            <div class="tag-list"><span>스킨</span><span>둥근틀</span><span>쇼핑몰</span></div>
           </article>
+
           <article class="project-card reveal">
-            <a class="project-card__image" href="https://www.behance.net/" target="_blank" rel="noreferrer">
-              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&auto=format&fit=crop&q=85" alt="대시보드 프로젝트">
+            <a class="project-card__image" href="https://ecudemo387386.cafe24.com/" target="_blank" rel="noopener noreferrer" aria-label="A타입 럭스 사이트 새 창으로 열기">
+              <img src="/img/A_SQUARE.png" alt="A타입 럭스 프로젝트 미리보기">
               <span class="project-card__arrow">↗</span>
             </a>
-            <div class="project-card__meta"><span>DASHBOARD · UI</span><span>2025</span></div>
-            <h3>Data Dashboard</h3>
-            <p>정보를 빠르게 파악할 수 있는 대시보드 UI</p>
-            <div class="tag-list"><span>React</span><span>Chart</span><span>CSS</span></div>
+            <div class="project-card__meta"><span>CAFE24 · E-COMMERCE</span><span>PROJECT</span></div>
+            <h3>LUX · SQUARE</h3>
+            <p>카페24 쇼핑몰 스킨</p>
+            <div class="tag-list"><span>스킨</span><span>사각틀<span><span>쇼핑몰</span></div>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://theflex.co.kr/" target="_blank" rel="noopener noreferrer" aria-label="더플렉스 사이트 새 창으로 열기">
+              <img src="/img/더플렉스.png" alt="더플렉스 프로젝트 미리보기">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>IMWEB · CORPORATE</span><span>PROJECT</span></div>
+            <h3>더플렉스</h3>
+            <p>아임웹 기반 기업 웹사이트</p>
+            <div class="tag-list"><span>홈페이지</span><span>브랜드소개</span></div>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://inside-snumedicine.co.kr/" target="_blank" rel="noopener noreferrer" aria-label="서울대웹진 사이트 새 창으로 열기">
+              <img src="/img/서울대웹진.png" alt="서울대웹진 프로젝트 미리보기">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>WORDPRESS · WEBZINE</span><span>PROJECT</span></div>
+            <h3>서울대웹진</h3>
+            <p>워드프레스 기반 웹진 구축</p>
+            <div class="tag-list"><span>웹진</span><span>뉴스레터</span></div>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://inandout.kr/" target="_blank" rel="noopener noreferrer" aria-label="인앤아웃코퍼레이션 사이트 새 창으로 열기">
+              <img src="/img/인앤아웃.png" alt="인앤아웃코퍼레이션 프로젝트 미리보기">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>IMWEB · CORPORATE</span><span>PROJECT</span></div>
+            <h3>인앤아웃코퍼레이션</h3>
+            <p>아임웹 기반 기업 웹사이트</p>
+            <div class="tag-list"><span>홈페이지</span><span>브랜드 소개</span></div>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://ecudemo391501.cafe24.com/" target="_blank" rel="noopener noreferrer" aria-label="어스트 사이트 새 창으로 열기">
+              <img src="/img/어스트.png" alt="어스트 프로젝트 미리보기">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>CAFE24</span><span>PROJECT</span></div>
+            <h3>어스트</h3>
+            <p>카페24 쇼핑몰 구축</p>
+            <div class="tag-list"><span>스킨</span><span>의류</span><span>쇼핑몰</span></div>
+          </article>
+
+          <!--
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://everybo.cafe24.com/skin-skin1" target="_blank" rel="noopener noreferrer" aria-label="리보마케팅 사이트 새 창으로 열기">
+              <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=1000&auto=format&fit=crop&q=85" alt="리보마케팅 프로젝트 미리보기">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>CAFE24 · SKIN 1</span><span>PROJECT</span></div>
+            <h3>리보마케팅</h3>
+            <p>카페24 쇼핑몰 구축</p>
+            <div class="tag-list"><span>웹 퍼블리싱</span><span>반응형 UI</span><span>사이트 구축</span></div>
+          </article>
+          -->
+
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://liizstore.cafe24.com/skin-skin1" target="_blank" rel="noopener noreferrer" aria-label="리즈 사이트 새 창으로 열기">
+              <img src="/img/리즈.png" alt="리즈 프로젝트 미리보기">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>CAFE24</span><span>PROJECT</span></div>
+            <h3>리즈</h3>
+            <p>카페24 쇼핑몰 구축</p>
+            <div class="tag-list"><span>화장품</span><span>쇼핑몰</span></div>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://banila0821.cafe24.com/skin-skin1/index.html" target="_blank" rel="noopener noreferrer" aria-label="snsup 사이트 새 창으로 열기">
+              <img src="/img/snsup.png" alt="snsup 프로젝트 미리보기">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>CAFE24</span><span>PROJECT</span></div>
+            <h3>snsup</h3>
+            <p>카페24 쇼핑몰 구축</p>
+            <div class="tag-list"><span>sns 마케팅</span><span>쇼핑몰</span>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://broommasterclean.com/" target="_blank" rel="noopener noreferrer" aria-label="브룸마스터크린 사이트 새 창으로 열기">
+              <img src="/img/브룸마스터크린.png" alt="브룸마스터크린 프로젝트 미리보기">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>WORDPRESS · WEBSITE</span><span>PROJECT</span></div>
+            <h3>브룸마스터크린</h3>
+            <p>브랜드 웹사이트 구축</p>
+            <div class="tag-list"><span>청소업체</span><span>홈페이지</span></div>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://cosmocnc2.cafe24.com/skin-skin2" target="_blank" rel="noopener noreferrer" aria-label="스테들러폼 코리아 사이트 새 창으로 열기">
+              <img src="/img/스테들러폼.png" alt="스테들러폼 코리아 프로젝트 미리보기">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>CAFE24</span><span>PROJECT</span></div>
+            <h3>스테들러폼 코리아</h3>
+            <p>카페24 쇼핑몰 구축</p>
+            <div class="tag-list"><span>가구</span><span>쇼핑몰</span>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://easypeasy2787.cafe24.com/skin-skin20" target="_blank" rel="noopener noreferrer" aria-label="이지피지 사이트 새 창으로 열기">
+              <img src="/img/이지피지.png" alt="이지피지 프로젝트 미리보기">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>CAFE24</span><span>PROJECT</span></div>
+            <h3>이지피지</h3>
+            <p>카페24 홈페이지 구축</p>
+            <div class="tag-list"><span>홈페이지</span><span>브랜드 소개</span><span>포트폴리오</span></div>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-card__image" href="https://pcplus2023.cafe24.com/skin-skin2" target="_blank" rel="noopener noreferrer" aria-label="피씨플러스 사이트 새 창으로 열기">
+              <img src="/img/피씨플러스.png" alt="피씨플러스 프로젝트 미리보기">
+              <span class="project-card__arrow">↗</span>
+            </a>
+            <div class="project-card__meta"><span>CAFE24</span><span>PROJECT</span></div>
+            <h3>피씨플러스</h3>
+            <p>카페24 쇼핑몰 구축</p>
+            <div class="tag-list"><span>쇼핑몰</span><span>브랜드 소개</span></div>
           </article>
         </div>
       </section>
@@ -155,20 +351,21 @@
           <h2>Education & <span>experience.</span></h2>
         </div>
         <div class="timeline">
-          <article class="timeline-item reveal"><span class="timeline-item__date">2024 — NOW</span><div><h3>Front-end Developer</h3><p class="timeline-item__place">Creative Studio · Seoul</p><p>브랜드 웹사이트 및 쇼핑몰 구축, 반응형 UI 개발과 유지보수</p></div><span class="timeline-dot"></span></article>
-          <article class="timeline-item reveal"><span class="timeline-item__date">2023 — 2024</span><div><h3>Web Design & Development</h3><p class="timeline-item__place">Digital Academy</p><p>웹 디자인, 퍼블리싱 및 프론트엔드 개발 과정 수료</p></div><span class="timeline-dot"></span></article>
-          <article class="timeline-item reveal"><span class="timeline-item__date">2020 — 2023</span><div><h3>Visual Communication</h3><p class="timeline-item__place">University</p><p>시각 디자인 기초와 디지털 콘텐츠 제작 경험</p></div><span class="timeline-dot"></span></article>
+          <article class="timeline-item reveal"><span class="timeline-item__date">2025 — 2026</span><div><h3>(주)온스웹</h3><p class="timeline-item__place">Creative Studio · Seoul</p><p>브랜드 웹사이트 및 쇼핑몰 구축, 반응형 UI 개발과 유지보수</p></div><span class="timeline-dot"></span></article>
+          <article class="timeline-item reveal"><span class="timeline-item__date">2024 — 2025</span><div><h3>Web Design & Development</h3><p class="timeline-item__place">Digital Academy</p><p>메가스터디 아카데미 풀스택 개발 과정 수료</p></div><span class="timeline-dot"></span></article>
+          <article class="timeline-item reveal"><span class="timeline-item__date">2021 — 2022</span><div><h3>(주)아이크로진</h3><p class="timeline-item__place">Publisher</p><p>국내 홈페이지 및 쇼핑몰, 해외 홈페이지 개발 및 유지보수</p></div><span class="timeline-dot"></span></article>
+          <article class="timeline-item reveal"><span class="timeline-item__date">2015 — 2020</span><div><h3>신구대학교 졸업</h3><p class="timeline-item__place">University</p><p>웹IT학과에서 개발자과정 교육</p></div><span class="timeline-dot"></span></article>
         </div>
       </section>
 
       <section class="section contact-section" id="contact" data-section>
         <div class="contact-section__inner reveal">
           <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
-          <h2>Let's make<br><span>something great.</span></h2>
-          <p>새로운 프로젝트와 좋은 인연을 기다리고 있어요.<br>편하게 연락 주세요.</p>
-          <a class="contact-button contact-button--wide" href="mailto:hello@example.com"><span>hello@example.com</span><span>↗</span></a>
+          <h2>Let's make<br><span>Something Great.</span></h2>
+          <p>새로운 프로젝트와 좋은 인연을 기다리고 있어요.</p>
+          <a class="contact-button contact-button--wide" target="_blank" href="https://mail.google.com/mail/?view=cm&fs=1&to=jinsu4205@gmail.com"><span>jinsu4205@gmail.com</span><span>↗</span></a>
         </div>
-        <div class="contact-bottom"><span>THANKS FOR SCROLLING</span><span>DESIGNED & BUILT WITH CARE · 2026</span></div>
+        <div class="contact-bottom"><span>THANKS FOR SCROLLING</span><span>BUILT WITH CARE · 2026</span></div>
       </section>
     </main>
 
